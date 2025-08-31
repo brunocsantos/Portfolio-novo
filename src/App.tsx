@@ -1,26 +1,32 @@
 import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { ThemeProvider } from 'styled-components';
+import { GlobalStyles } from './styles/GlobalStyles';
+import { theme } from './styles/theme';
+import HeroSection from './components/Sections/HeroSection';
+import AboutSection from './components/Sections/AboutSection';
+import SkillsSection from './components/Sections/SkillsSection';
+import ProjectsSection from './components/Sections/ProjectsSection';
+import ContactSection from './components/Sections/ContactSection';
+import Footer from './components/layout/Footer';
+import Sidebar from './components/layout/Sidebar';
 
-function App() {
+const App: React.FC = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeProvider theme={theme}>
+      <GlobalStyles />
+      <Sidebar />
+      
+      <main>
+        <HeroSection/>        
+        <AboutSection />
+        <SkillsSection />
+        <ProjectsSection />
+        <ContactSection />
+      </main>
+      
+      <Footer />
+    </ThemeProvider>
   );
-}
+};
 
 export default App;
