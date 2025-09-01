@@ -105,12 +105,12 @@ const skillsData = [
   {
     title: 'UX E UI',
     icon: '🖥️',
-    skills: ['Figma', 'Adobe XD', 'NestJS', 'Python', 'Django']
+    skills: ['Figma', 'Adobe XD', 'Illustrator', 'Photoshop', 'Canva']
   },
   {
     title: 'Banco de Dados',
     icon: '🗄️',
-    skills: ['MongoDB', 'PostgreSQL', 'MySQL']
+    skills: ['PostgreSQL', 'MySQL']
   }
 ];
 

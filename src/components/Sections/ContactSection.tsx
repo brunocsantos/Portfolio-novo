@@ -208,7 +208,7 @@ const ContactSection: React.FC = () => {
                 <EmailIcon fontSize="medium" />
                 <div>
                   <h4>Email</h4>
-                  <a href="mailto:contato@exemplo.com">contato@exemplo.com</a>
+                  <a href="mailto:Bruno5734@hotmail.com">Bruno5734@hotmail.com</a>
                 </div>
               </InfoItem>
               
@@ -216,7 +216,7 @@ const ContactSection: React.FC = () => {
                 <PhoneIcon fontSize="medium" />
                 <div>
                   <h4>Telefone</h4>
-                  <a href="tel:+5511999999999">+55 (11) 99999-9999</a>
+                  <a href="https://wa.me/11980482380"> (11) 98048-2380</a>
                 </div>
               </InfoItem>
             </ContactInfo>

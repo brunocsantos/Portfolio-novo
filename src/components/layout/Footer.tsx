@@ -3,7 +3,6 @@ import styled from 'styled-components';
 import { 
   GitHub as GitHubIcon,
   LinkedIn as LinkedInIcon,
-  Twitter as TwitterIcon 
 } from '@mui/icons-material';
 
 const FooterContainer = styled.footer`
@@ -54,7 +53,7 @@ const Footer: React.FC = () => {
     <FooterContainer>
       <SocialLinks>
         <SocialLink 
-          href="https://github.com" 
+          href="https://github.com/brunocsantos" 
           target="_blank" 
           rel="noopener noreferrer"
           aria-label="GitHub"
@@ -63,7 +62,7 @@ const Footer: React.FC = () => {
         </SocialLink>
         
         <SocialLink 
-          href="https://linkedin.com" 
+          href="https://www.linkedin.com/in/bruno-carvalho-954130115/" 
           target="_blank" 
           rel="noopener noreferrer"
           aria-label="LinkedIn"
@@ -71,14 +70,6 @@ const Footer: React.FC = () => {
           <LinkedInIcon />
         </SocialLink>
         
-        <SocialLink 
-          href="https://twitter.com" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          aria-label="Twitter"
-        >
-          <TwitterIcon />
-        </SocialLink>
       </SocialLinks>
       
       <Copyright>
@@ -86,7 +77,7 @@ const Footer: React.FC = () => {
       </Copyright>
       
       <Credits>
-        Desenvolvido com ❤️ por <a href="#home">Bruno Carvalho</a>
+        Desenvolvido  por <a href="#home">Bruno Carvalho</a>
       </Credits>
     </FooterContainer>
   );

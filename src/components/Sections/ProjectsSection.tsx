@@ -187,13 +187,12 @@ interface Project {
 const projectsData: Project[] = [
   {
     id: 1,
-    title: 'E-commerce Platform',
+    title: 'Aparecida do Futuro CMDCA',
     description: 'Plataforma completa de e-commerce com carrinho de compras, checkout e painel administrativo.',
-    tags: ['React', 'Node.js', 'MongoDB'],
-    image: '/project1.jpg',
-    github: 'https://github.com',
-    live: 'https://example.com',
-    category: 'UI e UX'
+    tags: ['Wordpress', 'Elementor', 'Woocommerce'],
+    image: 'aparecidasite.JPG',
+    live: 'https://aparecidadofuturo.org/',
+    category: 'Front-End'
   },
 ];
 

@@ -7,7 +7,6 @@ import {
   GetApp as DownloadIcon
 } from '@mui/icons-material';
 
-// Animação de partículas
 const particleAnimation = keyframes`
   0% {
     transform: translateY(0) translateX(0) rotate(0deg);
@@ -19,7 +18,6 @@ const particleAnimation = keyframes`
   }
 `;
 
-// Animação de ondas vermelhas
 const waveAnimation = keyframes`
   0% {
     transform: rotate(0deg);
@@ -29,7 +27,6 @@ const waveAnimation = keyframes`
   }
 `;
 
-// Animação de gradiente pulsante
 const gradientPulse = keyframes`
   0%, 100% {
     background-position: 0% 50%;
@@ -41,7 +38,6 @@ const gradientPulse = keyframes`
   }
 `;
 
-// Animação de pulsação para a imagem
 const pulseAnimation = keyframes`
   0% {
     transform: scale(0.98);
@@ -57,7 +53,6 @@ const pulseAnimation = keyframes`
   }
 `;
 
-// Novas animações para o efeito de digitação
 const typingAnimation = keyframes`
   from { width: 0 }
   to { width: 100% }
@@ -299,7 +294,6 @@ const SocialLink = styled(motion.a)`
 
 const HeroSection: React.FC = () => {
   const handleAnimationEnd = () => {
-    // Remove a animação após completar para manter o gradiente
     const elements = document.querySelectorAll('.hero-title');
     elements.forEach(el => {
       
@@ -355,7 +349,7 @@ const HeroSection: React.FC = () => {
             </PrimaryButton>
             
             <SecondaryButton
-              href="/cv.pdf"
+              href="/public/Curriculo_Bruno_Carvalho2025V2.pdf"
               download
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.98 }}
@@ -370,7 +364,7 @@ const HeroSection: React.FC = () => {
             transition={{ delay: 1, duration: 0.5 }}
           >
             <SocialLink
-              href="https://github.com"
+              href="https://github.com/brunocsantos"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.1 }}
@@ -380,7 +374,7 @@ const HeroSection: React.FC = () => {
             </SocialLink>
             
             <SocialLink
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/bruno-carvalho-954130115/"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.1 }}
@@ -397,7 +391,7 @@ const HeroSection: React.FC = () => {
           transition={{ delay: 0.6, duration: 0.8 }}
         >
           <HeroImage 
-            src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+            src="foto01.jpg" 
             alt="Bruno Carvalho"
           />
         </HeroImageContainer>
